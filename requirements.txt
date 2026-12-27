@@ -5,4 +5,4 @@ langchain_groq==0.2.0
 langchain_text_splitters==0.3.0
 langgraph==0.2.35
 python-dotenv==1.0.1
-streamlit==1.39.0
+streamlit==1.54.0
